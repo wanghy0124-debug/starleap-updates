@@ -1,0 +1,36 @@
+{
+  "webVersion": "3.3.4",
+  "minNativeVersion": "3.2.0",
+  "publishedAt": "2026-12-10T14:22:05.985Z",
+  "releaseNotes": [
+    "修复倒计时试听铃声与到时响铃无声问题（消除音频解锁竞态，升级 WebAudio 缓冲直出与 HTMLAudio 双引擎）"
+  ],
+  "webBundle": {
+    "url": "bundles/web-v3.3.4.zip",
+    "sha256": "f07b424eda8369a56282b1915ae2f5d00fb5489b47f1318dce73bd8a5fd7e765",
+    "size": 317250
+  },
+  "nativePackages": {
+    "android": {
+      "version": "3.2.1",
+      "filename": "starleap-v3.2.1.apk",
+      "url": "downloads/starleap-v3.2.1.apk",
+      "sha256": "a95d2cc46108841a451ef0ea935404d4fdca80bee804f9af5732ccbb6d0ef12a",
+      "size": 3723446
+    },
+    "macArm64": {
+      "version": "3.2.0",
+      "filename": "星跃成长-3.2.0-arm64.dmg",
+      "url": "http://43.143.236.170:9999/downloads/starleap-3.2.0-arm64.dmg",
+      "sha256": "6729d2f5f53cf8ad7718645a3a372e40f580d0db620c30af7d4c4d8e239c1931",
+      "size": 132342590
+    },
+    "winX64": {
+      "version": "3.2.0",
+      "filename": "星跃成长-Windows绿色免安装版-3.2.0-x64.zip",
+      "url": "http://43.143.236.170:9999/downloads/starleap-win-3.2.0-x64.zip",
+      "sha256": "c13f7cb8586317ab6b624aa608ea512f40e4d12ee5c363417e944529ac0c56ee",
+      "size": 169893065
+    }
+  }
+}
